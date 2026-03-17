@@ -1,0 +1,167 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+:root{
+  --primary:#003366;
+  --accent:#ffc107;
+  --bg1:#eef5ff;
+  --bg2:#ffffff;
+}
+
+/* SECTION */
+.dsk-contact-ultra{
+  font-family:'Poppins',sans-serif;
+  background:
+    radial-gradient(circle at top right,#dbeafe,transparent 40%),
+    linear-gradient(135deg,var(--bg1),var(--bg2));
+  padding:110px 20px;
+}
+
+/* HEADER */
+.dsk-contact-ultra h2{
+  text-align:center;
+  font-size:46px;
+  color:var(--primary);
+  margin-bottom:10px;
+}
+.dsk-contact-ultra .sub{
+  text-align:center;
+  color:#555;
+  font-size:17px;
+  margin-bottom:70px;
+}
+
+/* GRID */
+.contact-wrap{
+  max-width:1250px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:1.3fr 1fr;
+  gap:60px;
+}
+
+/* MAP */
+.map-glass{
+  border-radius:30px;
+  overflow:hidden;
+  box-shadow:0 35px 80px rgba(0,0,0,.18);
+  border:6px solid rgba(255,255,255,.6);
+}
+
+.map-glass iframe{
+  width:100%;
+  height:450px;
+  border:0;
+}
+
+/* INFO PANEL */
+.info-panel{
+  background:rgba(255,255,255,.75);
+  backdrop-filter:blur(16px);
+  border-radius:30px;
+  padding:50px;
+  box-shadow:0 30px 70px rgba(0,0,0,.15);
+}
+
+/* INFO ITEM */
+.info-item{
+  display:flex;
+  gap:20px;
+  padding:18px;
+  border-radius:20px;
+  margin-bottom:20px;
+  transition:.3s;
+}
+
+.info-item:hover{
+  background:#ADD8E6;
+}
+
+.icon{
+  width:56px;
+  height:56px;
+  border-radius:16px;
+  background:linear-gradient(135deg,var(--primary),#1e90ff);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:#fff;
+  font-size:22px;
+  flex-shrink:0;
+}
+
+.info-item h4{
+  margin:0;
+  font-size:18px;
+  color:var(--primary);
+}
+
+.info-item p{
+  margin:6px 0 0;
+  color:#555;
+  font-size:15px;
+}
+
+.info-item a{
+  text-decoration:none;
+  font-weight:600;
+  color:var(--primary);
+}
+
+/* WHATSAPP BOX */
+.whatsapp-box{
+  background:linear-gradient(135deg,#25d366,#1ebc57);
+  color:#fff;
+}
+
+.whatsapp-box h4,
+.whatsapp-box a,
+.whatsapp-box p{
+  color:#fff;
+}
+
+/* SOCIAL */
+.social-row{
+  display:flex;
+  gap:18px;
+  margin-top:35px;
+}
+
+.social-row a{
+  width:52px;
+  height:52px;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:22px;
+  color:#fff;
+  text-decoration:none;
+}
+
+.whatsapp{background:#25d366;}
+.youtube{background:#ff0000;}
+.facebook{background:#1877f2;}
+.email{background:#e53935;}
+
+/* CTA */
+.cta-box{
+  margin-top:45px;
+  background:linear-gradient(135deg,var(--accent),#ff9800);
+  padding:20px;
+  border-radius:22px;
+  text-align:center;
+  font-weight:700;
+  color:var(--primary);
+  font-size:18px;
+  box-shadow:0 15px 40px rgba(0,0,0,.15);
+}
+
+/* MOBILE */
+@media(max-width:900px){
+  .contact-wrap{
+    grid-template-columns:1fr;
+  }
+  .dsk-contact-ultra h2{
+    font-size:34px;
+  }
+}

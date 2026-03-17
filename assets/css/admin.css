@@ -1,0 +1,30 @@
+body{
+background:#f4f7fc;
+font-family:Arial, sans-serif;
+}
+
+.module-card{
+text-decoration:none;
+color:black;
+}
+
+.card{
+border:none;
+border-radius:12px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card h5{
+font-weight:600;
+margin-bottom:10px;
+}
+
+.card p{
+font-size:13px;
+color:#666;
+}

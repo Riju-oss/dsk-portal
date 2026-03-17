@@ -1,0 +1,468 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* HEADER */
+/* --- DESKTOP VIEW (Computer) --- */
+.menu-toggle {
+    display: none; /* Hide the ☰ icon on computers */
+    font-size: 28px;
+    color: #00eaff;
+    cursor: pointer;
+}
+
+/* --- MOBILE VIEW (Phone/Tablet) --- */
+@media (max-width: 992px) {
+    .menu-toggle {
+        display: block; /* Show the ☰ icon */
+    }
+
+    .nav-menu {
+        position: absolute;
+        top: 100%; /* Sits exactly below the header */
+        left: 0;
+        width: 100%;
+        background: #0f2027; /* Matches your header color */
+        flex-direction: column; /* Stacks links vertically */
+        gap: 0;
+        max-height: 0; /* Hidden by default */
+        overflow: hidden;
+        transition: 0.4s ease-in-out;
+        box-shadow: 0 10px 15px rgba(0,0,0,0.3);
+    }
+
+    /* When JavaScript adds the 'active' class */
+    .nav-menu.active {
+        max-height: 100vh; /* Opens the menu */
+        padding: 20px 0;
+    }
+
+    .nav-menu li {
+        width: 100%;
+        text-align: center;
+        padding: 15px 0;
+        border-bottom: 1px solid rgba(255,255,255,0.05);
+    }
+
+    .nav-btn {
+        display: inline-block;
+        margin: 10px 0;
+    }
+}
+.dsk-header{
+background:#0f2027;
+padding:15px 0;
+position:sticky;
+top:0;
+z-index:1000;
+width:100%;
+}
+.nav-menu a.active{
+color:#00eaff;
+border-bottom:2px solid #00eaff;
+}
+.nav-container{
+max-width:1200px;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:0 20px;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:45px;
+}
+
+.logo span{
+color:#00eaff;
+font-weight:700;
+font-size:18px;
+}
+
+.nav-menu{
+list-style:none;
+display:flex;
+gap:25px;
+margin:0;
+padding:0;
+align-items:center;
+}
+
+.nav-menu li{
+display:inline-block;
+}
+
+.nav-menu a{
+color:white;
+text-decoration:none;
+font-size:14px;
+transition:0.3s;
+}
+
+.nav-menu a:hover{
+color:#00eaff;
+}
+
+.nav-btn{
+background:#00eaff;
+padding:6px 14px;
+border-radius:20px;
+color:#003b44 !important;
+font-weight:600;
+}
+/* ================= FOOTER ================= */
+
+.dsk-footer{
+background:#0b1c2d;
+color:#fff;
+font-family:Poppins,sans-serif;
+padding:40px 20px 15px;
+}
+
+.dsk-footer-wrap{
+max-width:1200px;
+margin:auto;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:30px;
+}
+
+.dsk-footer img{
+width:130px;
+margin-bottom:10px;
+}
+
+.dsk-footer h4{
+font-size:17px;
+margin-bottom:10px;
+border-bottom:2px solid #00e5ff;
+display:inline-block;
+}
+
+.dsk-footer p,
+.dsk-footer a{
+font-size:14px;
+color:#ddd;
+text-decoration:none;
+}
+
+.dsk-footer a:hover{
+color:#00e5ff;
+}
+
+.dsk-map iframe{
+width:100%;
+height:150px;
+border:0;
+border-radius:10px;
+}
+
+.dsk-copy{
+text-align:center;
+margin-top:20px;
+border-top:1px solid #333;
+padding-top:10px;
+font-size:13px;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+/* ================= HERO SECTION ================= */
+
+.dsk-landing{
+min-height:100vh;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+display:flex;
+align-items:center;
+justify-content:center;
+color:#fff;
+position:relative;
+overflow:hidden;
+}
+
+.dsk-landing::before{
+content:"";
+position:absolute;
+width:600px;
+height:600px;
+background:radial-gradient(circle,#00eaff55,transparent 65%);
+top:-200px;
+left:-200px;
+animation:floatBg 12s infinite alternate;
+}
+
+@keyframes floatBg{
+to{transform:translate(180px,180px);}
+}
+
+.dsk-box{
+width:100%;
+max-width:1100px;
+padding:70px 20px;
+text-align:center;
+position:relative;
+z-index:2;
+}
+
+/* LOGO */
+
+.dsk-logo{
+width:120px;
+margin-bottom:20px;
+animation:logoFloatGlow 4s ease-in-out infinite;
+}
+
+@keyframes logoFloatGlow{
+0%{
+transform:translateY(0);
+filter:drop-shadow(0 0 10px #00eaff);
+}
+50%{
+transform:translateY(-12px);
+filter:drop-shadow(0 0 30px #00ffa6);
+}
+100%{
+transform:translateY(0);
+filter:drop-shadow(0 0 10px #00eaff);
+}
+}
+
+/* TITLE */
+
+.center-name{
+font-size:40px;
+font-weight:700;
+margin-bottom:5px;
+background:linear-gradient(90deg,#00eaff,#00ffa6,#00eaff);
+background-size:200% auto;
+color:transparent;
+animation:textGradient 3s linear infinite;
+}
+
+@keyframes textGradient{
+to{background-position:200% center;}
+}
+
+.dsk-brand-tagline{
+font-size:15px;
+letter-spacing:1.5px;
+margin-bottom:15px;
+color:#b8f7ff;
+}
+
+.subline{
+font-size:17px;
+margin-bottom:35px;
+color:#e0f7ff;
+}
+
+/* FEATURES */
+
+.dsk-features{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+.feature{
+width:240px;
+padding:25px;
+border-radius:18px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
+transition:.35s;
+}
+
+.feature:hover{
+transform:translateY(-10px);
+box-shadow:0 30px 60px rgba(0,0,0,.4);
+}
+
+.feature h3{
+font-size:18px;
+margin-bottom:8px;
+color:#00ffa6;
+}
+
+.feature p{
+font-size:14px;
+color:#dffbff;
+}
+
+/* CTA BUTTONS */
+
+.dsk-cta{
+margin-top:40px;
+display:flex;
+justify-content:center;
+gap:15px;
+flex-wrap:wrap;
+}
+
+.dsk-btn{
+padding:14px 34px;
+border-radius:40px;
+font-size:15px;
+font-weight:600;
+border:none;
+cursor:pointer;
+background:linear-gradient(90deg,#00eaff,#00ffa6);
+color:#003b44;
+transition:.3s;
+text-decoration:none;
+}
+
+.dsk-btn:hover{
+transform:scale(1.08);
+}
+
+.dsk-btn.alt{
+background:transparent;
+border:2px solid #00eaff;
+color:#00eaff;
+}
+
+/* ================= ACHIEVEMENTS ================= */
+
+.dsk-achievements{
+padding:80px 20px;
+text-align:center;
+background:#f5fbff;
+}
+
+.dsk-achievements h2{
+font-size:32px;
+margin-bottom:40px;
+}
+
+.dsk-stats{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.stat{
+background:white;
+padding:30px;
+border-radius:15px;
+width:200px;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+.stat h3{
+font-size:30px;
+color:#00bcd4;
+}
+
+/* ================= COURSES ================= */
+
+.dsk-courses{
+padding:80px 20px;
+text-align:center;
+}
+
+.course-grid{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.course-card{
+background:white;
+padding:30px;
+width:250px;
+border-radius:15px;
+box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+/* ================= WHY DSK ================= */
+
+.why-dsk{
+padding:80px 20px;
+background:#eef9ff;
+text-align:center;
+}
+
+.why-grid{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:20px;
+margin-top:40px;
+}
+
+.why-box{
+background:white;
+padding:20px 25px;
+border-radius:10px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+/* ================= TESTIMONIALS ================= */
+
+.testimonials{
+padding:80px 20px;
+text-align:center;
+}
+
+.testimonial-grid{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+margin-top:40px;
+}
+
+.testimonial{
+width:260px;
+padding:25px;
+background:#f5fbff;
+border-radius:15px;
+}
+
+/* ================= FINAL CTA ================= */
+.final-cta {
+  padding: 80px 20px;
+  /* Matching Palette: Safe Trust (Blues) */
+  background: linear-gradient(135deg, #f5fbff, #00a8ff); /* Rich Royal to Bright Sky Blue */
+  text-align: center;
+  color:black; /* Clean white text for perfect contrast */
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:768px){
+
+.center-name{
+font-size:28px;
+}
+
+.dsk-features{
+flex-wrap:nowrap;
+overflow-x:auto;
+}
+
+.feature{
+min-width:220px;
+}
+
+.dsk-btn{
+width:100%;
+max-width:260px;
+}
+
+}

@@ -1,0 +1,343 @@
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+/* GLOBAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+html, body {
+    overflow-x: hidden;
+}
+
+/* NAVBAR STYLES */
+.landing-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.btn-login {
+    background: #003366;
+    color: #fff;
+    padding: 10px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-login:hover {
+    background: #002244;
+    transform: translateY(-2px);
+}
+
+/* SECTION */
+.dsk-owner-premium {
+    background: 
+        radial-gradient(circle at top left, #e3f0ff, transparent 40%),
+        linear-gradient(135deg, #eef5ff, #ffffff);
+    padding: 100px 20px;
+}
+
+/* WRAPPER */
+.dsk-owner-box {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    gap: 70px;
+    align-items: center;
+    flex-wrap: wrap;
+    overflow: hidden;
+}
+
+/* IMAGE */
+.dsk-owner-photo {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.dsk-owner-photo img {
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+    aspect-ratio: 3/4;
+    object-fit: cover;
+    border-radius: 30px;
+    box-shadow: 0 30px 70px rgba(0,0,0,.2);
+    border: 8px solid rgba(255,255,255,.9);
+    animation: float 5s ease-in-out infinite;
+}
+
+/* FLOAT ANIMATION */
+@keyframes float {
+    0%, 100% { transform: translateY(0) }
+    50% { transform: translateY(-12px) }
+}
+
+/* CONTENT GLASS CARD */
+.dsk-owner-glass {
+    flex: 2;
+    background: rgba(255, 255, 255, .6);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-radius: 30px;
+    padding: 50px;
+    box-shadow: 0 20px 60px rgba(0,0,0,.08);
+}
+
+/* BADGE */
+.dsk-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #003366;
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 14px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+/* HEADINGS */
+.dsk-owner-glass h2 {
+    font-size: 38px;
+    color: #003366;
+    margin-bottom: 25px;
+}
+
+/* QUOTES */
+.dsk-quote {
+    position: relative;
+    font-size: 18px;
+    line-height: 1.8;
+    color: #333;
+    margin-bottom: 18px;
+    padding-left: 40px;
+}
+
+.dsk-quote::before {
+    content: '“';
+    position: absolute;
+    left: 0;
+    top: -12px;
+    font-size: 52px;
+    color: #ffc107;
+    font-weight: 700;
+}
+
+/* SIGNATURE */
+.dsk-sign {
+    margin-top: 30px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #003366;
+}
+
+.dsk-sign span {
+    display: block;
+    font-size: 14px;
+    color: #555;
+    font-weight: 400;
+}
+
+/* STATS */
+.dsk-owner-stats {
+    display: flex;
+    gap: 30px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.stat-box {
+    background: #fff;
+    border-radius: 18px;
+    padding: 18px 22px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+.stat-box h3 {
+    color: #003366;
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+.stat-box p {
+    font-size: 14px;
+    color: #666;
+}
+
+/* MOBILE FIX */
+@media (max-width: 768px) {
+    .dsk-owner-premium { padding: 70px 15px; }
+    .dsk-owner-box { flex-direction: column; gap: 40px; text-align: center; }
+    .dsk-owner-photo img { max-width: 260px; animation: none; }
+    .dsk-owner-glass { padding: 30px 22px; }
+    .dsk-owner-glass h2 { font-size: 28px; }
+    .dsk-quote { padding-left: 0; font-size: 16px; }
+    .dsk-quote::before { left: 50%; transform: translateX(-50%); top: -22px; }
+    .dsk-owner-stats { justify-content: center; }
+}
+/* ================= TEAM SECTION STYLES ================= */
+.dsk-team-ultra {
+    background: radial-gradient(circle at top right, #dbeafe, transparent 40%),
+                linear-gradient(135deg, #eef5ff, #ffffff);
+    padding: 110px 20px;
+}
+
+.dsk-team-ultra h2 {
+    text-align: center;
+    font-size: 44px;
+    color: #003366;
+    margin-bottom: 70px;
+}
+
+/* GRID SYSTEM */
+.ultra-grid {
+    max-width: 1250px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 40px;
+}
+
+/* CARDS */
+.ultra-card {
+    position: relative;
+    background: rgba(255, 255, 255, .65);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-radius: 28px;
+    padding: 45px 25px;
+    text-align: center;
+    box-shadow: 0 30px 70px rgba(0, 0, 0, .12);
+    transition: .5s;
+    overflow: hidden;
+}
+
+.ultra-card:hover {
+    transform: translateY(-18px) scale(1.02);
+    box-shadow: 0 40px 90px rgba(0, 123, 255, .25);
+}
+
+/* IMAGE RINGS */
+.photo-ring {
+    width: 150px;
+    height: 150px;
+    margin: auto;
+    border-radius: 50%;
+    padding: 5px;
+    background: conic-gradient(from 0deg, #ffc107, #003366, #ffc107);
+    animation: spin 6s linear infinite;
+}
+
+.photo-ring.stop {
+    animation: none;
+}
+
+
+.photo {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #fff;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* CARD CONTENT */
+.ultra-card h3 {
+    margin-top: 18px;
+    font-size: 21px;
+    color: #003366;
+}
+
+.role {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.exp {
+    font-size: 14px;
+    color: #003366;
+    font-weight: 600;
+}
+
+.subjects {
+    font-size: 14px;
+    color: #444;
+    margin-top: 6px;
+}
+
+.tag {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 16px;
+    border-radius: 20px;
+    font-size: 13px;
+    background: #003366;
+    color: #fff;
+}
+
+.tag.owner {
+    background: linear-gradient(135deg, #ffc107, #ff9800);
+    color: #003366;
+    font-weight: 700;
+}
+
+/* HOVER OVERLAY */
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(0, 51, 102, .95), rgba(0, 0, 0, .9));
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+    opacity: 0;
+    transition: .4s;
+}
+
+.ultra-card:hover .overlay {
+    opacity: 1;
+}
+
+.overlay span {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* OWNER CARD GRID SPAN */
+.owner-card {
+    grid-column: span 2;
+}
+
+@media(max-width: 900px) {
+    .owner-card { grid-column: span 1; }
+}
+
+@media(max-width: 768px) {
+    .dsk-team-ultra h2 { font-size: 32px; }
+}
